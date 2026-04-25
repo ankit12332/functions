@@ -1,0 +1,16 @@
+{
+  "name": "functions",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "vercel-dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {
+    "hono": "^4.12.15"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "vercel": "^39.0.0"
+  }
+}
